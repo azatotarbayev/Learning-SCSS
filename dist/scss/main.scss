@@ -1,0 +1,24 @@
+@import './resets';
+@import './variables';
+
+body
+{
+    background: $accent-color;
+    color: $text-color;
+}
+.main
+{
+    border: 1px solid white;
+    width: 80%;
+    margin: 0 auto;
+
+    #{&}__paragraph
+    {
+        font-weight: map-get($font-weights, bold);
+
+        &:hover
+        {
+            color: blue;
+        }
+    }
+}
